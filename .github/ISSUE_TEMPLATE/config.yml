@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ROS 2 Official Documentation
+    url: https://docs.ros.org/en/humble/
+    about: Official tutorials, design documents, and API guides for ROS 2 Humble
+  - name: ROS Discourse Community
+    url: https://discourse.ros.org/
+    about: Ask architectural questions and engage with the broader ROS community
